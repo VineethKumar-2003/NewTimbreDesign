@@ -11,7 +11,7 @@ import SwiftUI
 struct NewTimbreDesignApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            UploadView()
         }
     }
 }
